@@ -11,6 +11,7 @@
 !Build/
 !Build/WebGL/
 !Build/WebGL/README.md
+!Build/WebGL/**
 
 # IDE and OS files
 .DS_Store
